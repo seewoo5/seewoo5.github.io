@@ -70,7 +70,7 @@ Also, the proofs for $f_{+}$ and $f_{-}$ (which are $a$ and $b$ in the original 
 
 For the mathlib upstreaming group, we discussed upstreaming a definition of "packing", although we haven't settled on a single definition yet.
 You can find two PRs: [this](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/pull/533) and [this](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/pull/535).
-We - or at least I - wanted to consider the general situation of packing a metric space with different possible shapes that isometrically embed into an ambient shape without overlapping (there are several problems that consider such "multipacking", e.g. [binary packing](https://arxiv.org/abs/1206.2608) or the [Meir-Moser conjecture](link.springer.com/article/10.1007/s00454-023-00523-y)).
+We - or at least I - wanted to consider the general situation of packing a metric space with different possible shapes that isometrically embed into an ambient shape without overlapping (there are several problems that consider such "multipacking", e.g. [binary packing](https://arxiv.org/abs/1206.2608) or the [Meir-Moser conjecture](https://link.springer.com/article/10.1007/s00454-023-00523-y)).
 We also started to upstream other theorems that have existed in our project for a long time, such as the [Jacobi identity](https://github.com/leanprover-community/mathlib4/pull/46565) ($\theta_3^4 = \theta_2^4 + \theta_4^4$) and the [$E_8$-lattice](https://github.com/leanprover-community/mathlib4/pull/46557).
 There will be more!
 
@@ -79,7 +79,7 @@ On Monday and Tuesday mornings, there were talks by the maintainers (me, Sid, Ch
 Lazar Milikic also introduced his [LeanFlow](https://arxiv.org/abs/2607.20503) and gave the participants access to it (I used it several times and it worked pretty well - I learned that open-weight models are good enough to formalize some theorems).
 On Tuesday evening, Jireh Loreaux gave a talk on his new tactic `simp_side`, which is `simp` but allows side goals to be proved later.
 On Wednesday, Moritz Firsching gave a talk on his project [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures), which is, in my opinion, a very important project behind all the "big" results by company O and company A (note that the Formal Conjectures project is currently maintained by DeepMind).
-On Thursday, Bhavik Metha gave a talk on certifying the Riemann Hypothesis up to height $10^8$, and I think it was the best time to give the talk! The overall idea seems to have a wide range of applications in formally verifying numerical analysis.
+On Thursday, Bhavik Mehta gave a talk on certifying the Riemann Hypothesis up to height $10^8$, and I think it was the best time to give the talk! The overall idea seems to have a wide range of applications in formally verifying numerical analysis.
 
 Before the packathon started, I thought that the [schedule](https://seewoo5.github.io/EPFL-Packathon-2026/schedule/) was a little "packed". But I found that every participant was focused on formalizing, and I even got some PR alerts at night.
 I think it went pretty well and we made significant progress on the project; probably more than we did in the past 10 months.
@@ -113,7 +113,7 @@ Thank you my ~~old~~new pal Claude for implementing these!
 
 - `E8-lattice-projections`: Drag and rotate the E8 figure on the main page.
 - `sphere-packing-history`: On the "Venue" page, zoom out until you find all the other places related to the history of the sphere packing problem. Then the Bernoulli Center's description changes.
-- `lean-infoview`: CMD (or CTRL) + SPACE + ENTER, which is the shortcut for the Lean infoview in VSCode.
+- `lean-infoview`: CMD (or CTRL) + SHIFT + ENTER, which is the shortcut for the Lean infoview in VSCode.
 - `2d-packing`: On any page, type the word "pack" or the [Konami Code](https://en.wikipedia.org/wiki/Konami_Code), and 2D balls drop, one of which is red.
 - `leaning-lean`: If you put your mouse cursor over any "Lean" on the webpage, it tilts.
 - `bernoulli-twelve-691`: Put your mouse cursor on "Bernoulli" and wait for 12 seconds. I made this easier to find (by adding a counter), but forgot to push it.
@@ -127,12 +127,14 @@ Thank you my ~~old~~new pal Claude for implementing these!
 
 After organizing the packathon and having many formalizers at EPFL, I once again realized how important it is to talk to humans (instead of machine gods) and learn from them.
 It's been 3 months since I arrived at EPFL, and due to some unexpected events, I've spent most of my time talking to machines about proofs written by machines (and giving talks to humans - which was the most enjoyable part).
-During the packathon, we also used machines a lot to write actual code. However, I found (even before the packathon) that it is important to start by making good design choices before we actually ask machines, and I learned the same thing again during the packathon.
+During the packathon, we also used machines a lot to write actual code. However, I found (even before the packathon) that it is important to start by making good design choices before we actually ask machines, and I learned the same thing again during the packathon (of course, machines can now make good high-level decisions about definitions, but they are still not as good as humans).
 I think, in this age, we should hold more workshops and conferences, so that we can keep having precious human conversations.
 Machines are great, but humans are awesome!
 
 <p align="center">
 <img src="/assets/images/packathon-photo.jpg">
+<br>
+<em>Thank you all for coming!</em>
 </p>
 
 (A draft of this blog post was polished later with help from Claude.)
