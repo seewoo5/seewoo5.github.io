@@ -12,6 +12,7 @@ I mostly do computational number theory, using CAS (Sage, MAGMA, ...), proof ass
 
 **Preprints (submitted)**
 
+- **Discrete sign uncertainty constants and their limits**, [arXiv](https://arxiv.org/abs/2612.12000) [github](https://github.com/seewoo5/discrete-sign-uncertainty)
 - **Positive quasimodular forms and the sign uncertainty principle**, [arXiv](https://arxiv.org/abs/2608.15415) [github](https://github.com/seewoo5/posqmf) [blog](https://seewoo5.github.io/jekyll/update/2026/08/16/sign-uncertainty-principle.html)
 - (with B. Banwait, X. Huang, K. Lee, T. Oliver, A. Podznyakov) **Decision trees, Frobenius traces, and Weierstrass coefficients of elliptic curves**, [arXiv](https://arxiv.org/abs/2607.24251) [github](https://github.com/seewoo5/ML-Weierstrass)
 - (with K. Lau, K. Ono) **Formalized $q$-series: The Rogers-Ramanujan Identities and Beyond**, [arXiv](https://arxiv.org/abs/2607.01544) [github](https://github.com/AxiomMath/RogersRamanujan) [slide](https://seewoo5.github.io/assets/presentations/q-series-formalization.pdf)
